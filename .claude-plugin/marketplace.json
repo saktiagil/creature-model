@@ -1,0 +1,13 @@
+{
+  "name": "local-creature-model",
+  "owner": {
+    "name": "local"
+  },
+  "plugins": [
+    {
+      "name": "creature-model",
+      "source": "./",
+      "description": "Sheet to 3D model to Roblox (see plugin.json)."
+    }
+  ]
+}

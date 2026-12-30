@@ -1,0 +1,8 @@
+{
+  "name": "creature-model",
+  "version": "1.0.0",
+  "description": "Sheet to 3D model to Roblox: builds a low-poly three.js viewer and GLB from a creature-sheet spec, and optionally rigs it as a Roblox bird asset.",
+  "author": {
+    "name": "local"
+  }
+}
